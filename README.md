@@ -33,3 +33,9 @@
 - **Cloud & DevOps:** Vercel · Render · AWS (Lambda, S3, EC2, CloudFormation) · Docker · GitHub Actions
 - **Testing:** pytest · Vitest · Jest · Playwright
 
+
+---
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Karthik%20Guttula-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthikguttulax/)
