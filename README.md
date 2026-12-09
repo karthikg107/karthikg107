@@ -26,10 +26,10 @@
 
 ## 🧰 Tech stack
 
-**Frontend:** Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vite
-**Backend:** Node.js · Express · Python · FastAPI · REST APIs · JWT auth
-**Data:** PostgreSQL · Prisma · SQLAlchemy · Redis · SQLite
-**AI:** LLM APIs (OpenAI, Anthropic, Gemini) · AI agents and tool calling · TensorFlow / Keras
-**Cloud & DevOps:** Vercel · Render · AWS (Lambda, S3, EC2, CloudFormation) · Docker · GitHub Actions
-**Testing:** pytest · Vitest · Jest · Playwright
+- **Frontend:** Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Vite
+- **Backend:** Node.js · Express · Python · FastAPI · REST APIs · JWT auth
+- **Data:** PostgreSQL · Prisma · SQLAlchemy · Redis · SQLite
+- **AI:** LLM APIs (OpenAI, Anthropic, Gemini) · AI agents and tool calling · TensorFlow / Keras
+- **Cloud & DevOps:** Vercel · Render · AWS (Lambda, S3, EC2, CloudFormation) · Docker · GitHub Actions
+- **Testing:** pytest · Vitest · Jest · Playwright
 
